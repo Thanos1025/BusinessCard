@@ -1,0 +1,112 @@
+.dark {
+    --bg-color: #26235c;
+    --color: white;
+    --border-color: #f7df1e;
+    --accent-color: #8277d3;
+    background-color: #d5c6ff;
+}
+.light {
+    --bg-color: #fff;
+    --color: #252525;
+    --border-color: #26235c;
+    --accent-color: #b9a4f1;
+    --btn-font-color: #26235c;
+    background-color: #d5c6ff;
+}
+
+.theme-toggle-button{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 20px 20px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1em;
+    color: var(--btn-font-color);
+    background-color: var(--accent-color);
+}
+
+.card {
+    width: 450px;
+    height: 600px;
+    border: 1px solid;
+    padding: 15px;
+    border-radius: 20px;
+    position: relative;
+    background-color: var(--bg-color);
+    color: var(--color);
+}
+
+.image-border{
+    padding: 5px;
+    width: 150px;
+    height: 150px;
+    border: 5px solid var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+.image{
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.image img{
+    margin:-23px 0px 0px -23px;
+    width: 132%;
+    height: 132%;
+}
+.name{
+    margin: 10px auto;
+    text-align: center;
+}
+.profession{
+    margin: 0px auto;
+    text-align: center;
+    color: var(--btn-font-color);
+}
+.desciption{
+    margin: 15px auto;
+    text-align: center;
+}
+.skills{
+    margin: 10px auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 40px;
+}
+.skills li{
+    list-style: none;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: var(--accent-color);
+    color: var(--btn-font-color);
+}
+
+.socila-media{
+    margin: auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.socila-media li{
+    list-style: none;
+    width: 30px;
+    height: 30px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    cursor: pointer;
+    background-color: var(--accent-color);
+    color: var(--btn-font-color);
+}
